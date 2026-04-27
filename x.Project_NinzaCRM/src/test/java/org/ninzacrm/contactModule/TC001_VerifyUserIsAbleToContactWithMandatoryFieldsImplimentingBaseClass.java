@@ -4,9 +4,9 @@ import java.io.IOException;
 
 import org.ninzacrm.businessutility.BaseClass;
 import org.ninzacrm.genericutility.WebDriverUtility;
-import org.ninzacrm.objectRepositry.ContactPage;
-import org.ninzacrm.objectRepositry.CreateContactPage;
-import org.ninzacrm.objectRepositry.DashBoardPage;
+import org.ninzacrm.objectrepositry.ContactPage;
+import org.ninzacrm.objectrepositry.CreateContactPage;
+import org.ninzacrm.objectrepositry.DashBoardPage;
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;
 import org.testng.Reporter;
@@ -14,7 +14,7 @@ import org.testng.annotations.Test;
 
 public class TC001_VerifyUserIsAbleToContactWithMandatoryFieldsImplimentingBaseClass extends BaseClass {
 	
-
+  
 		@Test
 		public void tc001_VerifyUserIsAbleToContactWithMandatoryFields() throws IOException, InterruptedException {
 			
