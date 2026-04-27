@@ -3,14 +3,13 @@ package org.ninzacrm.campaignModule;
 import java.io.IOException;
 
 import org.ninzacrm.businessutility.BaseClass;
-import org.ninzacrm.objectRepositry.CampaignPage;
-import org.ninzacrm.objectRepositry.CreateCampaignPage;
-import org.ninzacrm.objectRepositry.DashBoardPage;
+import org.ninzacrm.objectrepositry.CampaignPage;
+import org.ninzacrm.objectrepositry.CreateCampaignPage;
+import org.ninzacrm.objectrepositry.DashBoardPage;
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;
 import org.testng.Reporter;
 import org.testng.annotations.Test;
-
 
 public class TC002_VerifyUserIsAbleToCreateCampaignWithAllFieldsImplimentingBaseClass extends BaseClass {
 	

@@ -6,12 +6,12 @@ import java.time.Duration;
 import org.ninzacrm.genericutility.FileUtility;
 import org.ninzacrm.genericutility.JavaUtility;
 import org.ninzacrm.genericutility.WebDriverUtility;
-import org.ninzacrm.objectRepositry.CampaignPage;
-import org.ninzacrm.objectRepositry.ContactPage;
-import org.ninzacrm.objectRepositry.CreateCampaignPage;
-import org.ninzacrm.objectRepositry.CreateContactPage;
-import org.ninzacrm.objectRepositry.DashBoardPage;
-import org.ninzacrm.objectRepositry.LoginPage;
+import org.ninzacrm.objectrepositry.CampaignPage;
+import org.ninzacrm.objectrepositry.ContactPage;
+import org.ninzacrm.objectrepositry.CreateCampaignPage;
+import org.ninzacrm.objectrepositry.CreateContactPage;
+import org.ninzacrm.objectrepositry.DashBoardPage;
+import org.ninzacrm.objectrepositry.LoginPage;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
@@ -26,19 +26,15 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
 
-
 public class BaseClass {
-	
 	
 		public WebDriver driver = null;
 		public static WebDriver sdriver=null;
+
 		//create object for generic utility classes
-		public JavaUtility jutil=new JavaUtility();
-		
-		public WebDriverUtility wutil=new WebDriverUtility();
-		
-		public FileUtility futil=new FileUtility();
-		
+		public JavaUtility jutil = new JavaUtility();
+		public WebDriverUtility wutil = new WebDriverUtility();
+		public FileUtility futil = new FileUtility();
 		
 		public DashBoardPage dashboardpage;
 		public CampaignPage campaignpage;
